@@ -15,9 +15,13 @@ contains release files only; the source remains in the private
 - `Steel-Portable-Windows.zip` — portable application
 - `SHA256SUMS.txt` — checksums for verifying the downloads
 
-The 7.5.0 work is still in development and is not available as a stable
-download. Follow the [Releases page](https://github.com/MrRenntech/Steel-Releases/releases)
-for published builds.
+The 7.5.0 Windows work is still in development and is not available as a
+stable download. Android 0.2.0 is also a development/debug build; it is not a
+Play Store release, and its experimental VisionPsy2 image analysis still needs
+device verification. Follow the
+[Releases page](https://github.com/MrRenntech/Steel-Releases/releases) for
+published builds. This README is updated only after a release asset is
+actually available.
 
 ## Verification
 
