@@ -15,13 +15,11 @@ contains release files only; the source remains in the private
 - `Steel-Portable-Windows.zip` — portable application
 - `SHA256SUMS.txt` — checksums for verifying the downloads
 
-The 7.5.0 Windows work is still in development and is not available as a
-stable download. Android 0.2.0 is also a development/debug build; it is not a
-Play Store release, and its experimental VisionPsy2 image analysis still needs
-device verification. Follow the
-[Releases page](https://github.com/MrRenntech/Steel-Releases/releases) for
-published builds. This README is updated only after a release asset is
-actually available.
+Steel 7.5.0 and Android 0.2.0 are test builds, not stable releases. The
+[test-build-301 prerelease](https://github.com/MrRenntech/Steel-Releases/releases/tag/test-build-301)
+contains the Windows portable ZIP, Android debug APK, and SHA-256 manifest.
+The APK is not a Play Store release, and VisionPsy2 image analysis still needs
+device verification. The latest stable Windows release remains 7.4.0.
 
 ## Verification
 
